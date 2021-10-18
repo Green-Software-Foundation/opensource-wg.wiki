@@ -1,0 +1,1 @@
+Welcome to the [Innovation WG](https://github.com/Green-Software-Foundation/innovation_wg/wiki/Welcome-to-the-Innovation-Working-Group!)
