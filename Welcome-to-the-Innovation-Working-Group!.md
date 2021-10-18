@@ -19,6 +19,7 @@ Pierre & Dan
 ## [Innovation WG GitHub repositories](https://github.com/Green-Software-Foundation/innovation_wg)
 
 ## Resources
+* [General onboarding](https://github.com/Green-Software-Foundation/onboarding/wiki)
 * [Meeting Schedule](https://lists.greensoftware.io/g/innovation/calendar) (Members Only)
 * [Shared Google Drive](https://drive.google.com/drive/u/3/folders/1clNLC2JzsbDcn9yFH11rCtz1jqTTDqzE) (Members Only)
 * [Slack Channel](https://greensoftware-zzk1035.slack.com/archives/C024C0GB3LP) (Members Only)
