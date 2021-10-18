@@ -1,6 +1,4 @@
-Welcome to the innovation_wg wiki!
-
-## Welcome to the Innovation Working Group!
+# Welcome to the Innovation Working Group!
 
 To find details of the projects we are working on, please read our Handbook, which includes details about how to get involved, and the current projects we are working on.
 
